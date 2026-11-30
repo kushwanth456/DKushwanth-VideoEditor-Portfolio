@@ -50,6 +50,10 @@ GitHub Pages serves static files only. It cannot run the local Express server, s
 
 Video files in these folders default to the `Other` category and 9:16 cards. YouTube and Instagram links can still be added as entries in the `projects` array in `public/site-content.json`; YouTube thumbnails are derived from the video link.
 
+### Add YouTube edits with links only
+
+Paste one YouTube video or Shorts URL per line into `public/youtube-links.txt`. No title or description is needed: the build creates a thumbnail, detects Shorts links, and includes each link in the homepage carousel and Work archive. Clicking a card opens that video on YouTube. Save the file to GitHub to trigger a new site build.
+
 Commit the video files to `main`; GitHub Actions rebuilds and republishes the site. GitHub blocks regular repository files larger than 100 MiB, and published Pages sites are limited to 1 GB total, so compress large clips or use YouTube/Instagram links. [GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) · [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 
 The local admin and its original folder-based workflow continue to run with `npm run dev`. For a static preview that uses the new folders, run `npm run dev:static`. Adding a file to either public folder requires pushing that file to GitHub for the online site to update.
