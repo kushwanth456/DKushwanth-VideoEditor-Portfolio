@@ -1,3 +1,4 @@
 # Add one YouTube video or Shorts URL per line.
 # Example: https://www.youtube.com/watch?v=VIDEO_ID
 # Shorts example: https://www.youtube.com/shorts/VIDEO_ID
+https://youtube.com/shorts/joCouic6Vos?si=PyHHg9X3HmxDQdF8
